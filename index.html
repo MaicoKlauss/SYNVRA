@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SYNVRA - Gerenciador de Tarefas</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>🧭 SYNVRA</h1>
+      <p>Gerencie suas tarefas com praticidade e estilo</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <button id="add-btn" class="floating-btn">＋ Nova Tarefa</button>
+
+    <section class="task-form hidden" id="task-section">
+      <h2>Adicionar Tarefa</h2>
+      <form id="task-form">
+        <input type="text" id="task-title" placeholder="Título da tarefa" required />
+        <input type="date" id="task-date" required />
+        <input type="time" id="task-time" required />
+        <button type="submit">Salvar</button>
+        <button type="button" id="cancel-btn" class="cancel">Cancelar</button>
+      </form>
+    </section>
+
+    <section class="task-list">
+      <h2>Minhas Tarefas</h2>
+      <div id="task-list"></div>
+    </section>
+  </main>
+
+  <div id="notification">
+    <strong>⚠️ Atenção!</strong> Faltam 5 minutos para: <span id="notif-task"></span>
+  </div>
+</body>
+</html>
